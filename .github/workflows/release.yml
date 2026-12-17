@@ -93,7 +93,7 @@ jobs:
           rustup target add "${{ matrix.target }}"
           if [ "${{ matrix.cross }}" = "linux-arm64" ]; then
             sudo apt-get update
-            sudo apt-get install -y --no-install-recommends gcc-aarch64-linux-gnu
+            sudo apt-get install -y --no-install-recommends gcc-aarch64-linux-gnu libc6-dev-arm64-cross
           fi
 
       - name: Build merloom-cli release binary
