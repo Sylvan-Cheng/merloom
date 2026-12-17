@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rust-wasm-js:
+    name: Rust, WASM & JS Parity
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install Rust components, WASM target & binaryen
+        run: |
+          rustup component add rustfmt clippy
+          rustup target add wasm32-unknown-unknown
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends binaryen
+
+      - name: Format check
+        run: cargo fmt --all -- --check
+
+      - name: Clippy (workspace + wasm32)
+        run: |
+          cargo clippy --workspace --all-targets --locked -- -D warnings
+          cargo clippy -p merloom-wasm --target wasm32-unknown-unknown --locked -- -D warnings
+
+      - name: Rust tests
+        run: cargo test --workspace --locked
+
+      - name: Build size-optimized WASM (with wasm-opt -Oz)
+        run: node packages/js/scripts/build-wasm.mjs
+
+      - name: JS/WASM parity tests & package dry-run
+        run: |
+          node --test packages/js/test/parity.test.mjs
+          node visual-showcase/generate.mjs
+          (cd packages/js && npm pack --dry-run)
+
+      - name: Native CLI release smoke check
+        run: |
+          cargo build -p merloom-cli --release --locked
+          ./target/release/merloom --version
+          printf 'flowchart LR\n  A[Start] --> B[End]\n' | ./target/release/merloom --format svg | grep -q '^<svg '
+
+  cli-cross-platform:
+    name: CLI Test (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-14, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Test merloom-cli
+        run: cargo test -p merloom-cli --locked
