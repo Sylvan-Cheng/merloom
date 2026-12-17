@@ -48,7 +48,7 @@
   },
   "scripts": {
     "build:wasm": "node ./scripts/build-wasm.mjs",
-    "prepack": "node --input-type=module -e \"import fs from 'node:fs'; if (!fs.existsSync('./wasm/merloom_wasm.wasm')) { console.error('Missing wasm/merloom_wasm.wasm — run `npm run build:wasm` first.'); process.exit(1); }\"",
+    "prepack": "node --input-type=module -e \"import fs from 'node:fs'; if (!fs.existsSync('./wasm/merloom_wasm.wasm')) { console.error('Missing wasm/merloom_wasm.wasm - run npm run build:wasm first.'); process.exit(1); }\"",
     "test": "node --test ./test/parity.test.mjs",
     "bench": "node ./test/bench.mjs"
   }

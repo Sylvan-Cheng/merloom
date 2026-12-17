@@ -74,7 +74,7 @@ jobs:
             bin: merloom
             cross: linux-arm64
           - target: aarch64-apple-darwin
-            os: macos-14
+            os: macos-latest
             archive: tar.gz
             bin: merloom
           - target: x86_64-pc-windows-msvc
