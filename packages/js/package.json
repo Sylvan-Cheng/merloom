@@ -1,0 +1,55 @@
+{
+  "name": "merloom",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Zero-dependency Rust + WebAssembly Mermaid renderer for SVG, CJK-aligned Unicode/ASCII, and structured Layout JSON.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./wasm/merloom_wasm.wasm": "./wasm/merloom_wasm.wasm",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/",
+    "wasm/merloom_wasm.wasm"
+  ],
+  "engines": {
+    "node": ">=20.16.0"
+  },
+  "keywords": [
+    "merloom",
+    "mermaid",
+    "rust",
+    "wasm",
+    "webassembly",
+    "diagram",
+    "svg",
+    "ascii",
+    "unicode",
+    "flowchart",
+    "sequence-diagram",
+    "class-diagram",
+    "er-diagram",
+    "xychart",
+    "pie-chart",
+    "state-diagram",
+    "cjk"
+  ],
+  "author": "Sylvan-Cheng <dev@sylvan.me>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sylvan-Cheng/merloom"
+  },
+  "scripts": {
+    "build:wasm": "node ./scripts/build-wasm.mjs",
+    "prepack": "node --input-type=module -e \"import fs from 'node:fs'; if (!fs.existsSync('./wasm/merloom_wasm.wasm')) { console.error('Missing wasm/merloom_wasm.wasm — run `npm run build:wasm` first.'); process.exit(1); }\"",
+    "test": "node --test ./test/parity.test.mjs",
+    "bench": "node ./test/bench.mjs"
+  }
+}
