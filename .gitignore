@@ -1,0 +1,6 @@
+/target
+/packages/js/node_modules
+/packages/js/wasm/*.wasm
+*.log
+.DS_Store
+Thumbs.db

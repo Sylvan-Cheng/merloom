@@ -1,0 +1,20 @@
+[package]
+name = "merloom-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Fast native CLI for rendering Mermaid diagrams to SVG, Unicode, ASCII, or structured layout JSON"
+
+[[bin]]
+name = "merloom"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+merloom-core.workspace = true
+serde_json.workspace = true
