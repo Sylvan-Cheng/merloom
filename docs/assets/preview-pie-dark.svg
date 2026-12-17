@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mmd-svg mmd-d46dbe1c" viewBox="0 0 492.67 358" width="492.67" height="358" style="--bg:#0d1117;--fg:#e6edf3;--line:#3d444d;--accent:#4493f8;--muted:#9198a1;background:var(--bg)">
+<style>
+  .mmd-d46dbe1c {
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--group-fill, var(--bg));
+    --_group-hdr:     var(--group-hdr, color-mix(in srgb, var(--fg) 5%, var(--bg)));
+    --_inner-stroke:  var(--inner-stroke, color-mix(in srgb, var(--fg) 12%, var(--bg)));
+    --_key-badge:     var(--key-badge, color-mix(in srgb, var(--fg) 10%, var(--_node-fill)));
+  }
+  .mmd-d46dbe1c text { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+</style>
+<text class="pie-title" x="246.33" y="51.3" text-anchor="middle" dy="0.35em" font-size="16" font-weight="600" fill="var(--_text)">Request Traffic Share</text>
+<g class="pie-slice-group"><title>API Gateway: 48 (48%)</title><path class="pie-slice" d="M156,202 L156,82 A120,120 0 0 1 171.04,321.05 Z" fill="color-mix(in srgb, var(--series-1, var(--accent, #3b82f6)) 82%, var(--fg) 18%)" stroke="var(--bg)" stroke-width="1.15" stroke-linejoin="round" data-label="API Gateway" data-value="48" data-percentage="48%" /></g>
+<g class="pie-slice-group"><title>Search: 27 (27%)</title><path class="pie-slice" d="M156,202 L171.04,321.05 A120,120 0 0 1 36,202 Z" fill="color-mix(in srgb, var(--series-2, #e07a5f) 82%, var(--fg) 18%)" stroke="var(--bg)" stroke-width="1.15" stroke-linejoin="round" data-label="Search" data-value="27" data-percentage="27%" /></g>
+<g class="pie-slice-group"><title>Workers: 15 (15%)</title><path class="pie-slice" d="M156,202 L36,202 A120,120 0 0 1 85.47,104.92 Z" fill="color-mix(in srgb, var(--series-3, #2a9d8f) 82%, var(--fg) 18%)" stroke="var(--bg)" stroke-width="1.15" stroke-linejoin="round" data-label="Workers" data-value="15" data-percentage="15%" /></g>
+<g class="pie-slice-group"><title>Webhooks: 7.5 (7.5%)</title><path class="pie-slice" d="M156,202 L85.47,104.92 A120,120 0 0 1 137.23,83.48 Z" fill="color-mix(in srgb, var(--series-4, #c48618) 82%, var(--fg) 18%)" stroke="var(--bg)" stroke-width="1.15" stroke-linejoin="round" data-label="Webhooks" data-value="7.5" data-percentage="7.5%" /></g>
+<g class="pie-slice-group"><title>Health Check: 2.5 (2.5%)</title><path class="pie-slice" d="M156,202 L137.23,83.48 A120,120 0 0 1 156,82 Z" fill="color-mix(in srgb, var(--series-5, #9b72cf) 82%, var(--fg) 18%)" stroke="var(--bg)" stroke-width="1.15" stroke-linejoin="round" data-label="Health Check" data-value="2.5" data-percentage="2.5%" /></g>
+<text class="pie-slice-label" x="230.25" y="197.33" text-anchor="middle" dy="0.35em" font-size="12" font-weight="600" fill="var(--bg)">48%</text>
+<text class="pie-slice-label" x="106.8" y="257.81" text-anchor="middle" dy="0.35em" font-size="12" font-weight="600" fill="var(--bg)">27%</text>
+<text class="pie-slice-label" x="89.71" y="168.22" text-anchor="middle" dy="0.35em" font-size="12" font-weight="600" fill="var(--bg)">15%</text>
+<text class="pie-slice-label" x="121.56" y="118.85" text-anchor="middle" dy="0.35em" font-size="12" font-weight="600" fill="var(--bg)">7.5%</text>
+<g class="pie-legend-item"><rect class="pie-legend-swatch" x="312" y="144" width="12" height="12" rx="3" ry="3" fill="color-mix(in srgb, var(--series-1, var(--accent, #3b82f6)) 82%, var(--fg) 18%)" /><text class="pie-legend-label" x="332" y="150" text-anchor="start" dy="0.35em" font-size="12" font-weight="500" fill="var(--_text)">API Gateway<tspan font-weight="400" fill="var(--_text-sec)"> 48 (48%)</tspan></text></g>
+<g class="pie-legend-item"><rect class="pie-legend-swatch" x="312" y="170" width="12" height="12" rx="3" ry="3" fill="color-mix(in srgb, var(--series-2, #e07a5f) 82%, var(--fg) 18%)" /><text class="pie-legend-label" x="332" y="176" text-anchor="start" dy="0.35em" font-size="12" font-weight="500" fill="var(--_text)">Search<tspan font-weight="400" fill="var(--_text-sec)"> 27 (27%)</tspan></text></g>
+<g class="pie-legend-item"><rect class="pie-legend-swatch" x="312" y="196" width="12" height="12" rx="3" ry="3" fill="color-mix(in srgb, var(--series-3, #2a9d8f) 82%, var(--fg) 18%)" /><text class="pie-legend-label" x="332" y="202" text-anchor="start" dy="0.35em" font-size="12" font-weight="500" fill="var(--_text)">Workers<tspan font-weight="400" fill="var(--_text-sec)"> 15 (15%)</tspan></text></g>
+<g class="pie-legend-item"><rect class="pie-legend-swatch" x="312" y="222" width="12" height="12" rx="3" ry="3" fill="color-mix(in srgb, var(--series-4, #c48618) 82%, var(--fg) 18%)" /><text class="pie-legend-label" x="332" y="228" text-anchor="start" dy="0.35em" font-size="12" font-weight="500" fill="var(--_text)">Webhooks<tspan font-weight="400" fill="var(--_text-sec)"> 7.5 (7.5%)</tspan></text></g>
+<g class="pie-legend-item"><rect class="pie-legend-swatch" x="312" y="248" width="12" height="12" rx="3" ry="3" fill="color-mix(in srgb, var(--series-5, #9b72cf) 82%, var(--fg) 18%)" /><text class="pie-legend-label" x="332" y="254" text-anchor="start" dy="0.35em" font-size="12" font-weight="500" fill="var(--_text)">Health Check<tspan font-weight="400" fill="var(--_text-sec)"> 2.5 (2.5%)</tspan></text></g>
+</svg>

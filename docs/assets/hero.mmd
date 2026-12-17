@@ -1,0 +1,18 @@
+flowchart LR
+  Client([Client]) --> GW[API Gateway]
+  subgraph Edge["Edge Layer"]
+    direction LR
+    GW -->|auth| Auth{Token Valid?}
+    Auth -->|miss| Worker[App Worker]
+    Auth -->|hit| Cache[(Redis Cache)]
+  end
+  subgraph Data["Data Plane"]
+    direction LR
+    Primary[(Primary DB)] -->|replicate| Replica[(Read Replica)]
+  end
+  Worker ==> Primary
+  Replica --> Resp([Response])
+  Cache --> Resp
+  Worker -.->|retry| GW
+  classDef entry fill:color-mix(in srgb, #2f81f7 14%, var(--bg)),stroke:#2f81f7,color:var(--fg)
+  class Client,Resp entry

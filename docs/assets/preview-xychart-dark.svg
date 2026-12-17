@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mmd-svg mmd-21947937" viewBox="0 0 734 522" width="734" height="522" style="--bg:#0d1117;--fg:#e6edf3;--line:#3d444d;--accent:#4493f8;--muted:#9198a1;background:var(--bg)">
+<style>
+  .mmd-21947937 {
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--group-fill, var(--bg));
+    --_group-hdr:     var(--group-hdr, color-mix(in srgb, var(--fg) 5%, var(--bg)));
+    --_inner-stroke:  var(--inner-stroke, color-mix(in srgb, var(--fg) 12%, var(--bg)));
+    --_key-badge:     var(--key-badge, color-mix(in srgb, var(--fg) 10%, var(--_node-fill)));
+  }
+  .mmd-21947937 text { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+</style>
+<line class="xychart-grid" x1="98" y1="452" x2="698" y2="452" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<line class="xychart-grid" x1="98" y1="409.5" x2="698" y2="409.5" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<line class="xychart-grid" x1="98" y1="367" x2="698" y2="367" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<line class="xychart-grid" x1="98" y1="324.5" x2="698" y2="324.5" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<line class="xychart-grid" x1="98" y1="282" x2="698" y2="282" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<line class="xychart-grid" x1="98" y1="239.5" x2="698" y2="239.5" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<line class="xychart-grid" x1="98" y1="197" x2="698" y2="197" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<line class="xychart-grid" x1="98" y1="154.5" x2="698" y2="154.5" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<line class="xychart-grid" x1="98" y1="112" x2="698" y2="112" stroke="color-mix(in srgb, var(--fg) 15%, transparent)" stroke-width="1" stroke-dasharray="4 4" opacity="0.9" />
+<path class="xychart-bar xychart-color-0" d="M127,367 L127,413 Q127,418 132,418 L164,418 Q169,418 169,413 L169,367 Z" fill="color-mix(in srgb, var(--bg) 72%, var(--series-1, var(--accent, #3b82f6)) 28%)" stroke="none" data-value="-12" data-label="Jan" />
+<path class="xychart-bar-stroke xychart-color-0" d="M127,367 L127,413 Q127,418 132,418 L164,418 Q169,418 169,413 L169,367" fill="none" stroke="var(--series-1, var(--accent, #3b82f6))" stroke-width="1.5" stroke-linejoin="round" />
+<path class="xychart-bar xychart-color-0" d="M227,367 L227,379 Q227,384 232,384 L264,384 Q269,384 269,379 L269,367 Z" fill="color-mix(in srgb, var(--bg) 72%, var(--series-1, var(--accent, #3b82f6)) 28%)" stroke="none" data-value="-4" data-label="Feb" />
+<path class="xychart-bar-stroke xychart-color-0" d="M227,367 L227,379 Q227,384 232,384 L264,384 Q269,384 269,379 L269,367" fill="none" stroke="var(--series-1, var(--accent, #3b82f6))" stroke-width="1.5" stroke-linejoin="round" />
+<path class="xychart-bar xychart-color-0" d="M327,367 L327,312.5 Q327,307.5 332,307.5 L364,307.5 Q369,307.5 369,312.5 L369,367 Z" fill="color-mix(in srgb, var(--bg) 72%, var(--series-1, var(--accent, #3b82f6)) 28%)" stroke="none" data-value="14" data-label="Mar" />
+<path class="xychart-bar-stroke xychart-color-0" d="M327,367 L327,312.5 Q327,307.5 332,307.5 L364,307.5 Q369,307.5 369,312.5 L369,367" fill="none" stroke="var(--series-1, var(--accent, #3b82f6))" stroke-width="1.5" stroke-linejoin="round" />
+<path class="xychart-bar xychart-color-0" d="M427,367 L427,253 Q427,248 432,248 L464,248 Q469,248 469,253 L469,367 Z" fill="color-mix(in srgb, var(--bg) 72%, var(--series-1, var(--accent, #3b82f6)) 28%)" stroke="none" data-value="28" data-label="Apr" />
+<path class="xychart-bar-stroke xychart-color-0" d="M427,367 L427,253 Q427,248 432,248 L464,248 Q469,248 469,253 L469,367" fill="none" stroke="var(--series-1, var(--accent, #3b82f6))" stroke-width="1.5" stroke-linejoin="round" />
+<path class="xychart-bar xychart-color-0" d="M527,367 L527,193.5 Q527,188.5 532,188.5 L564,188.5 Q569,188.5 569,193.5 L569,367 Z" fill="color-mix(in srgb, var(--bg) 72%, var(--series-1, var(--accent, #3b82f6)) 28%)" stroke="none" data-value="42" data-label="May" />
+<path class="xychart-bar-stroke xychart-color-0" d="M527,367 L527,193.5 Q527,188.5 532,188.5 L564,188.5 Q569,188.5 569,193.5 L569,367" fill="none" stroke="var(--series-1, var(--accent, #3b82f6))" stroke-width="1.5" stroke-linejoin="round" />
+<path class="xychart-bar xychart-color-0" d="M627,367 L627,155.25 Q627,150.25 632,150.25 L664,150.25 Q669,150.25 669,155.25 L669,367 Z" fill="color-mix(in srgb, var(--bg) 72%, var(--series-1, var(--accent, #3b82f6)) 28%)" stroke="none" data-value="51" data-label="Jun" />
+<path class="xychart-bar-stroke xychart-color-0" d="M627,367 L627,155.25 Q627,150.25 632,150.25 L664,150.25 Q669,150.25 669,155.25 L669,367" fill="none" stroke="var(--series-1, var(--accent, #3b82f6))" stroke-width="1.5" stroke-linejoin="round" />
+<line class="xychart-axis xychart-zero-axis" x1="98" y1="367" x2="698" y2="367" stroke="var(--_line)" stroke-width="1.25" />
+<line class="xychart-axis xychart-axis-x" x1="98" y1="452" x2="698" y2="452" stroke="var(--_node-stroke)" stroke-width="1.25" />
+<line class="xychart-axis xychart-axis-y" x1="98" y1="112" x2="98" y2="452" stroke="var(--_node-stroke)" stroke-width="1.25" />
+<line class="xychart-tick" x1="148" y1="452" x2="148" y2="457" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="148" y="470" text-anchor="middle" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">Jan</text>
+<line class="xychart-tick" x1="248" y1="452" x2="248" y2="457" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="248" y="470" text-anchor="middle" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">Feb</text>
+<line class="xychart-tick" x1="348" y1="452" x2="348" y2="457" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="348" y="470" text-anchor="middle" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">Mar</text>
+<line class="xychart-tick" x1="448" y1="452" x2="448" y2="457" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="448" y="470" text-anchor="middle" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">Apr</text>
+<line class="xychart-tick" x1="548" y1="452" x2="548" y2="457" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="548" y="470" text-anchor="middle" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">May</text>
+<line class="xychart-tick" x1="648" y1="452" x2="648" y2="457" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="648" y="470" text-anchor="middle" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">Jun</text>
+<line class="xychart-tick" x1="98" y1="452" x2="93" y2="452" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="452" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">-20</text>
+<line class="xychart-tick" x1="98" y1="409.5" x2="93" y2="409.5" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="409.5" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">-10</text>
+<line class="xychart-tick" x1="98" y1="367" x2="93" y2="367" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="367" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">0</text>
+<line class="xychart-tick" x1="98" y1="324.5" x2="93" y2="324.5" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="324.5" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">10</text>
+<line class="xychart-tick" x1="98" y1="282" x2="93" y2="282" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="282" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">20</text>
+<line class="xychart-tick" x1="98" y1="239.5" x2="93" y2="239.5" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="239.5" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">30</text>
+<line class="xychart-tick" x1="98" y1="197" x2="93" y2="197" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="197" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">40</text>
+<line class="xychart-tick" x1="98" y1="154.5" x2="93" y2="154.5" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="154.5" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">50</text>
+<line class="xychart-tick" x1="98" y1="112" x2="93" y2="112" stroke="var(--_node-stroke)" stroke-width="1" />
+<text class="xychart-label" x="82" y="112" text-anchor="end" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-muted)">60</text>
+<path class="xychart-line-shadow xychart-color-1" d="M148,401 C181.33,381.17 214.67,360.6 248,341.5 C281.33,322.4 314.67,303.93 348,286.25 C381.33,268.57 414.67,253.56 448,235.25 C481.33,216.94 514.67,191.27 548,175.75 C581.33,160.23 614.67,150.25 648,137.5" fill="none" stroke="var(--series-2, #e07a5f)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.12" transform="translate(0,2)" />
+<path class="xychart-line xychart-color-1" d="M148,401 C181.33,381.17 214.67,360.6 248,341.5 C281.33,322.4 314.67,303.93 348,286.25 C381.33,268.57 414.67,253.56 448,235.25 C481.33,216.94 514.67,191.27 548,175.75 C581.33,160.23 614.67,150.25 648,137.5" fill="none" stroke="var(--series-2, #e07a5f)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle class="xychart-dot xychart-color-1" cx="148" cy="401" r="4" fill="var(--series-2, #e07a5f)" stroke="var(--bg)" stroke-width="1.75" data-value="-8" data-label="Jan" />
+<circle class="xychart-dot xychart-color-1" cx="248" cy="341.5" r="4" fill="var(--series-2, #e07a5f)" stroke="var(--bg)" stroke-width="1.75" data-value="6" data-label="Feb" />
+<circle class="xychart-dot xychart-color-1" cx="348" cy="286.25" r="4" fill="var(--series-2, #e07a5f)" stroke="var(--bg)" stroke-width="1.75" data-value="19" data-label="Mar" />
+<circle class="xychart-dot xychart-color-1" cx="448" cy="235.25" r="4" fill="var(--series-2, #e07a5f)" stroke="var(--bg)" stroke-width="1.75" data-value="31" data-label="Apr" />
+<circle class="xychart-dot xychart-color-1" cx="548" cy="175.75" r="4" fill="var(--series-2, #e07a5f)" stroke="var(--bg)" stroke-width="1.75" data-value="45" data-label="May" />
+<circle class="xychart-dot xychart-color-1" cx="648" cy="137.5" r="4" fill="var(--series-2, #e07a5f)" stroke="var(--bg)" stroke-width="1.75" data-value="54" data-label="Jun" />
+<text class="xychart-axis-title" x="45" y="282" text-anchor="middle" transform="rotate(-90,45,282)" dy="0.35em" font-size="13" font-weight="500" fill="var(--_text-sec)">Delta (%)</text>
+<text class="xychart-title" x="398" y="50" text-anchor="middle" dy="0.35em" font-size="16" font-weight="600" fill="var(--_text)">Monthly Margin &amp; Growth</text>
+<g class="xychart-legend-item"><rect class="xychart-bar xychart-color-0" x="307.2" y="83" width="14" height="12" rx="3" ry="3" fill="color-mix(in srgb, var(--bg) 72%, var(--series-1, var(--accent, #3b82f6)) 28%)" stroke="var(--series-1, var(--accent, #3b82f6))" stroke-width="1.5" /><text class="xychart-label" x="327.2" y="89" text-anchor="start" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-sec)">Net Margin</text></g>
+<g class="xychart-legend-item"><line class="xychart-legend-line xychart-color-1" x1="402.73" y1="89" x2="420.73" y2="89" stroke="var(--series-2, #e07a5f)" stroke-width="2.5" stroke-linecap="round" /><circle cx="411.73" cy="89" r="3" fill="var(--series-2, #e07a5f)" stroke="var(--bg)" stroke-width="1.25" /><text class="xychart-label" x="426.73" y="89" text-anchor="start" dy="0.35em" font-size="12" font-weight="400" fill="var(--_text-sec)">YoY Growth</text></g>
+</svg>

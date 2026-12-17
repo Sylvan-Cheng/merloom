@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mmd-svg mmd-e9bf1104" viewBox="0 0 960.28 190" width="960.28" height="190" style="--bg:#ffffff;--fg:#1f2328;--line:#d1d9e0;--accent:#0969da;--muted:#59636e;background:var(--bg)">
+<style>
+  .mmd-e9bf1104 {
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--group-fill, var(--bg));
+    --_group-hdr:     var(--group-hdr, color-mix(in srgb, var(--fg) 5%, var(--bg)));
+    --_inner-stroke:  var(--inner-stroke, color-mix(in srgb, var(--fg) 12%, var(--bg)));
+    --_key-badge:     var(--key-badge, color-mix(in srgb, var(--fg) 10%, var(--_node-fill)));
+  }
+  .mmd-e9bf1104 text { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  .mmd-e9bf1104 .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, monospace; }
+</style>
+<defs>
+  <marker id="mmd-e9bf1104-er-one-start" markerWidth="24" markerHeight="16" refX="24" refY="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <line x1="19" y1="2" x2="19" y2="14" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" />
+    <line x1="14" y1="2" x2="14" y2="14" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" />
+  </marker>
+  <marker id="mmd-e9bf1104-er-one-end" markerWidth="24" markerHeight="16" refX="24" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <line x1="19" y1="2" x2="19" y2="14" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" />
+    <line x1="14" y1="2" x2="14" y2="14" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" />
+  </marker>
+  <marker id="mmd-e9bf1104-er-zero-one-start" markerWidth="24" markerHeight="16" refX="24" refY="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <line x1="19" y1="2" x2="19" y2="14" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" />
+    <circle cx="10" cy="8" r="4" fill="var(--bg)" stroke="var(--_line)" stroke-width="1.35" />
+  </marker>
+  <marker id="mmd-e9bf1104-er-zero-one-end" markerWidth="24" markerHeight="16" refX="24" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <line x1="19" y1="2" x2="19" y2="14" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" />
+    <circle cx="10" cy="8" r="4" fill="var(--bg)" stroke="var(--_line)" stroke-width="1.35" />
+  </marker>
+  <marker id="mmd-e9bf1104-er-many-start" markerWidth="24" markerHeight="16" refX="24" refY="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M14,8 L23,2 M14,8 L24,8 M14,8 L23,14" fill="none" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="12" y1="2" x2="12" y2="14" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" />
+  </marker>
+  <marker id="mmd-e9bf1104-er-many-end" markerWidth="24" markerHeight="16" refX="24" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M14,8 L23,2 M14,8 L24,8 M14,8 L23,14" fill="none" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="12" y1="2" x2="12" y2="14" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" />
+  </marker>
+  <marker id="mmd-e9bf1104-er-zero-many-start" markerWidth="24" markerHeight="16" refX="24" refY="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M15,8 L23,2 M15,8 L24,8 M15,8 L23,14" fill="none" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="9" cy="8" r="4" fill="var(--bg)" stroke="var(--_line)" stroke-width="1.35" />
+  </marker>
+  <marker id="mmd-e9bf1104-er-zero-many-end" markerWidth="24" markerHeight="16" refX="24" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M15,8 L23,2 M15,8 L24,8 M15,8 L23,14" fill="none" stroke="var(--_line)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="9" cy="8" r="4" fill="var(--bg)" stroke="var(--_line)" stroke-width="1.35" />
+  </marker>
+</defs>
+<path class="er-relationship" data-entity1="USER" data-entity2="ORDER" data-cardinality1="one" data-cardinality2="zero-many" data-identifying="true" data-label="places" d="M249.79,115 L367.83,115" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#mmd-e9bf1104-er-one-start)" marker-end="url(#mmd-e9bf1104-er-zero-many-end)" />
+<path class="er-relationship" data-entity1="ORDER" data-entity2="ORDER_ITEM" data-cardinality1="one" data-cardinality2="many" data-identifying="true" data-label="contains" d="M576.36,115 L694.4,115" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#mmd-e9bf1104-er-one-start)" marker-end="url(#mmd-e9bf1104-er-many-end)" />
+<g class="entity" data-id="USER" data-label="USER">
+  <rect x="40" y="52" width="209.79" height="86" rx="5" ry="5" fill="var(--_node-fill)" stroke="none" />
+  <path d="M40,86 L40,57 Q40,52 45,52 L244.79,52 Q249.79,52 249.79,57 L249.79,86 Z" fill="var(--_group-hdr)" stroke="none" />
+  <text x="144.89" y="69" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="0.35em">USER</text>
+  <line x1="40" y1="86" x2="249.79" y2="86" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <g class="er-attr"><title>Primary key</title>
+  <text x="50" y="98" class="mono" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-sec)">uuid</text>
+  <text x="99.6" y="98" class="mono" dy="0.35em" font-size="11" font-weight="500" fill="var(--_text)">id</text>
+  <rect class="er-key-badge" x="154.6" y="90.5" width="23.31" height="15" rx="3" ry="3" fill="var(--_key-badge)" stroke="color-mix(in srgb, var(--fg) 22%, transparent)" stroke-width="0.75" />
+  <text x="166.26" y="98" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">PK</text>
+  <text x="239.79" y="98" text-anchor="end" dy="0.35em" font-size="10" fill="var(--_text-muted)">Primary key</text>
+  </g>
+  <line x1="40" y1="110" x2="249.79" y2="110" stroke="var(--_inner-stroke)" stroke-width="0.6" opacity="0.65" />
+  <g class="er-attr"><title>Login email</title>
+  <text x="50" y="122" class="mono" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-sec)">string</text>
+  <text x="99.6" y="122" class="mono" dy="0.35em" font-size="11" font-weight="500" fill="var(--_text)">email</text>
+  <rect class="er-key-badge" x="154.6" y="114.5" width="23.31" height="15" rx="3" ry="3" fill="var(--_key-badge)" stroke="color-mix(in srgb, var(--fg) 22%, transparent)" stroke-width="0.75" />
+  <text x="166.26" y="122" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">UK</text>
+  <text x="239.79" y="122" text-anchor="end" dy="0.35em" font-size="10" fill="var(--_text-muted)">Login email</text>
+  </g>
+  <rect x="40" y="52" width="209.79" height="86" rx="5" ry="5" fill="none" stroke="var(--_node-stroke)" stroke-width="1.25" />
+</g>
+<g class="entity" data-id="ORDER" data-label="ORDER">
+  <rect x="367.83" y="40" width="208.53" height="110" rx="5" ry="5" fill="var(--_node-fill)" stroke="none" />
+  <path d="M367.83,74 L367.83,45 Q367.83,40 372.83,40 L571.36,40 Q576.36,40 576.36,45 L576.36,74 Z" fill="var(--_group-hdr)" stroke="none" />
+  <text x="472.1" y="57" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="0.35em">ORDER</text>
+  <line x1="367.83" y1="74" x2="576.36" y2="74" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="377.83" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-sec)">uuid</text>
+  <text x="434.03" y="86" class="mono" dy="0.35em" font-size="11" font-weight="500" fill="var(--_text)">id</text>
+  <rect class="er-key-badge" x="502.23" y="78.5" width="23.31" height="15" rx="3" ry="3" fill="var(--_key-badge)" stroke="color-mix(in srgb, var(--fg) 22%, transparent)" stroke-width="0.75" />
+  <text x="513.89" y="86" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">PK</text>
+  <line x1="367.83" y1="98" x2="576.36" y2="98" stroke="var(--_inner-stroke)" stroke-width="0.6" opacity="0.65" />
+  <g class="er-attr"><title>Owner</title>
+  <text x="377.83" y="110" class="mono" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-sec)">uuid</text>
+  <text x="434.03" y="110" class="mono" dy="0.35em" font-size="11" font-weight="500" fill="var(--_text)">user_id</text>
+  <rect class="er-key-badge" x="502.23" y="102.5" width="23.31" height="15" rx="3" ry="3" fill="var(--_key-badge)" stroke="color-mix(in srgb, var(--fg) 22%, transparent)" stroke-width="0.75" />
+  <text x="513.89" y="110" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">FK</text>
+  <text x="566.36" y="110" text-anchor="end" dy="0.35em" font-size="10" fill="var(--_text-muted)">Owner</text>
+  </g>
+  <line x1="367.83" y1="122" x2="576.36" y2="122" stroke="var(--_inner-stroke)" stroke-width="0.6" opacity="0.65" />
+  <g class="er-attr"><title>Amount</title>
+  <text x="377.83" y="134" class="mono" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-sec)">decimal</text>
+  <text x="434.03" y="134" class="mono" dy="0.35em" font-size="11" font-weight="500" fill="var(--_text)">total</text>
+  <text x="566.36" y="134" text-anchor="end" dy="0.35em" font-size="10" fill="var(--_text-muted)">Amount</text>
+  </g>
+  <rect x="367.83" y="40" width="208.53" height="110" rx="5" ry="5" fill="none" stroke="var(--_node-stroke)" stroke-width="1.25" />
+</g>
+<g class="entity" data-id="ORDER_ITEM" data-label="ORDER_ITEM">
+  <rect x="694.4" y="40" width="225.88" height="110" rx="5" ry="5" fill="var(--_node-fill)" stroke="none" />
+  <path d="M694.4,74 L694.4,45 Q694.4,40 699.4,40 L915.28,40 Q920.28,40 920.28,45 L920.28,74 Z" fill="var(--_group-hdr)" stroke="none" />
+  <text x="807.34" y="57" text-anchor="middle" font-size="13" font-weight="700" fill="var(--_text)" dy="0.35em">ORDER_ITEM</text>
+  <line x1="694.4" y1="74" x2="920.28" y2="74" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="704.4" y="86" class="mono" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-sec)">uuid</text>
+  <text x="740.8" y="86" class="mono" dy="0.35em" font-size="11" font-weight="500" fill="var(--_text)">order_id</text>
+  <rect class="er-key-badge" x="815.6" y="78.5" width="23.31" height="15" rx="3" ry="3" fill="var(--_key-badge)" stroke="color-mix(in srgb, var(--fg) 22%, transparent)" stroke-width="0.75" />
+  <text x="827.26" y="86" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">PK</text>
+  <rect class="er-key-badge" x="842.91" y="78.5" width="23.31" height="15" rx="3" ry="3" fill="var(--_key-badge)" stroke="color-mix(in srgb, var(--fg) 22%, transparent)" stroke-width="0.75" />
+  <text x="854.57" y="86" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">FK</text>
+  <line x1="694.4" y1="98" x2="920.28" y2="98" stroke="var(--_inner-stroke)" stroke-width="0.6" opacity="0.65" />
+  <text x="704.4" y="110" class="mono" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-sec)">uuid</text>
+  <text x="740.8" y="110" class="mono" dy="0.35em" font-size="11" font-weight="500" fill="var(--_text)">sku_id</text>
+  <rect class="er-key-badge" x="815.6" y="102.5" width="23.31" height="15" rx="3" ry="3" fill="var(--_key-badge)" stroke="color-mix(in srgb, var(--fg) 22%, transparent)" stroke-width="0.75" />
+  <text x="827.26" y="110" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">PK</text>
+  <rect class="er-key-badge" x="842.91" y="102.5" width="23.31" height="15" rx="3" ry="3" fill="var(--_key-badge)" stroke="color-mix(in srgb, var(--fg) 22%, transparent)" stroke-width="0.75" />
+  <text x="854.57" y="110" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">FK</text>
+  <line x1="694.4" y1="122" x2="920.28" y2="122" stroke="var(--_inner-stroke)" stroke-width="0.6" opacity="0.65" />
+  <g class="er-attr"><title>Quantity</title>
+  <text x="704.4" y="134" class="mono" dy="0.35em" font-size="11" font-weight="400" fill="var(--_text-sec)">int</text>
+  <text x="740.8" y="134" class="mono" dy="0.35em" font-size="11" font-weight="500" fill="var(--_text)">qty</text>
+  <text x="910.28" y="134" text-anchor="end" dy="0.35em" font-size="10" fill="var(--_text-muted)">Quantity</text>
+  </g>
+  <rect x="694.4" y="40" width="225.88" height="110" rx="5" ry="5" fill="none" stroke="var(--_node-stroke)" stroke-width="1.25" />
+</g>
+<g class="er-rel-label" data-entity1="USER" data-entity2="ORDER" data-label="places">
+  <rect x="280.23" y="104.35" width="47.73" height="21.3" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="304.09" y="115" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">places</text>
+</g>
+<g class="er-rel-label" data-entity1="ORDER" data-entity2="ORDER_ITEM" data-label="contains">
+  <rect x="602.64" y="104.35" width="56.04" height="21.3" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="630.66" y="115" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">contains</text>
+</g>
+</svg>

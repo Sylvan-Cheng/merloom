@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mmd-svg mmd-1c36e25c" viewBox="0 0 462.75 483.2" width="462.75" height="483.2" style="--bg:#ffffff;--fg:#1f2328;--line:#d1d9e0;--accent:#0969da;--muted:#59636e;background:var(--bg)">
+<style>
+  .mmd-1c36e25c {
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--group-fill, var(--bg));
+    --_group-hdr:     var(--group-hdr, color-mix(in srgb, var(--fg) 5%, var(--bg)));
+    --_inner-stroke:  var(--inner-stroke, color-mix(in srgb, var(--fg) 12%, var(--bg)));
+    --_key-badge:     var(--key-badge, color-mix(in srgb, var(--fg) 10%, var(--_node-fill)));
+  }
+  .mmd-1c36e25c text { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+</style>
+<defs>
+  <marker id="mmd-1c36e25c-seq-arrow" markerWidth="9" markerHeight="7" refX="8.5" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <polygon points="0 0.5, 8.5 3.5, 0 6.5" fill="var(--_arrow)" />
+  </marker>
+  <marker id="mmd-1c36e25c-seq-arrow-open" markerWidth="9" markerHeight="7" refX="8.5" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <polyline points="0.5 0.75, 8 3.5, 0.5 6.25" fill="none" stroke="var(--_arrow)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  </marker>
+  <marker id="mmd-1c36e25c-seq-cross" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <path d="M1.5,1.5 L8.5,8.5 M8.5,1.5 L1.5,8.5" fill="none" stroke="var(--_arrow)" stroke-width="1.6" stroke-linecap="round" />
+  </marker>
+</defs>
+<g class="block" data-type="alt" data-label="Token valid">
+  <rect x="36" y="156.9" width="371.61" height="238" rx="4" ry="4" fill="color-mix(in srgb, var(--fg) 1.5%, transparent)" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <line x1="36" y1="326.9" x2="407.61" y2="326.9" stroke="var(--_line)" stroke-width="1" stroke-dasharray="5 4" />
+</g>
+<line class="lifeline" data-actor="U" x1="84" y1="98.9" x2="84" y2="447.2" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="GW" x1="236.84" y1="98.9" x2="236.84" y2="447.2" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="DB" x1="381.61" y1="98.9" x2="381.61" y2="447.2" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" />
+<rect class="activation" data-actor="DB" x="376.61" y="202.9" width="10" height="42" rx="2" ry="2" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.1" />
+<rect class="activation" data-actor="GW" x="231.84" y="122.9" width="10" height="252" rx="2" ry="2" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.1" />
+<g class="block-header" data-type="alt" data-label="Token valid">
+  <polygon points="36,156.9 76,156.9 76,170.9 70,176.9 36,176.9" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1.25" stroke-linejoin="round" />
+  <text x="44" y="166.9" text-anchor="start" font-size="11" font-weight="600" fill="var(--_text)" dy="0.35em">alt</text>
+  <rect class="block-label-bg" x="94" y="157.75" width="76.23" height="19.3" rx="3.5" ry="3.5" fill="var(--bg)" stroke="none" />
+  <text x="99" y="167.4" text-anchor="start" font-size="11" font-weight="500" fill="var(--_text-sec)" dy="0.35em">[Token valid]</text>
+  <rect class="block-label-bg" x="94" y="330.25" width="58.05" height="19.3" rx="3.5" ry="3.5" fill="var(--bg)" stroke="none" />
+  <text x="99" y="339.9" text-anchor="start" font-size="11" font-weight="500" fill="var(--_text-sec)" dy="0.35em">[Expired]</text>
+</g>
+<g class="message" data-from="U" data-to="GW" data-label="POST /orders" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="84" y1="122.9" x2="231.84" y2="122.9" stroke="var(--_line)" stroke-width="1.25" marker-end="url(#mmd-1c36e25c-seq-arrow)" />
+  <circle class="seq-num-bg" cx="120.83" cy="112.9" r="7.5" fill="var(--bg)" stroke="var(--_arrow)" stroke-opacity="0.7" stroke-width="1.2" />
+  <text class="seq-num" x="120.83" y="112.9" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">1</text>
+  <text x="134.33" y="112.9" text-anchor="start" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">POST /orders</text>
+</g>
+<g class="message" data-from="GW" data-to="DB" data-label="INSERT order" data-line-style="solid" data-arrow-head="filled" data-self="false">
+  <line x1="241.84" y1="202.9" x2="376.61" y2="202.9" stroke="var(--_line)" stroke-width="1.25" marker-end="url(#mmd-1c36e25c-seq-arrow)" />
+  <circle class="seq-num-bg" cx="271.84" cy="192.9" r="7.5" fill="var(--bg)" stroke="var(--_arrow)" stroke-opacity="0.7" stroke-width="1.2" />
+  <text class="seq-num" x="271.84" y="192.9" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">2</text>
+  <text x="285.34" y="192.9" text-anchor="start" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">INSERT order</text>
+</g>
+<g class="message" data-from="DB" data-to="GW" data-label="200 OK" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="376.61" y1="244.9" x2="241.84" y2="244.9" stroke="var(--_line)" stroke-width="1.25" stroke-dasharray="6 4" marker-end="url(#mmd-1c36e25c-seq-arrow)" />
+  <circle class="seq-num-bg" cx="288.47" cy="234.9" r="7.5" fill="var(--bg)" stroke="var(--_arrow)" stroke-opacity="0.7" stroke-width="1.2" />
+  <text class="seq-num" x="288.47" y="234.9" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">3</text>
+  <text x="301.97" y="234.9" text-anchor="start" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">200 OK</text>
+</g>
+<g class="message" data-from="GW" data-to="U" data-label="201 Created" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="231.84" y1="286.9" x2="84" y2="286.9" stroke="var(--_line)" stroke-width="1.25" stroke-dasharray="6 4" marker-end="url(#mmd-1c36e25c-seq-arrow)" />
+  <circle class="seq-num-bg" cx="127.07" cy="276.9" r="7.5" fill="var(--bg)" stroke="var(--_arrow)" stroke-opacity="0.7" stroke-width="1.2" />
+  <text class="seq-num" x="127.07" y="276.9" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">4</text>
+  <text x="140.57" y="276.9" text-anchor="start" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">201 Created</text>
+</g>
+<g class="message" data-from="GW" data-to="U" data-label="401 Unauthorized" data-line-style="dashed" data-arrow-head="filled" data-self="false">
+  <line x1="231.84" y1="374.9" x2="84" y2="374.9" stroke="var(--_line)" stroke-width="1.25" stroke-dasharray="6 4" marker-end="url(#mmd-1c36e25c-seq-arrow)" />
+  <circle class="seq-num-bg" cx="114" cy="364.9" r="7.5" fill="var(--bg)" stroke="var(--_arrow)" stroke-opacity="0.7" stroke-width="1.2" />
+  <text class="seq-num" x="114" y="364.9" text-anchor="middle" dy="0.35em" font-size="9" font-weight="600" fill="var(--_text)">5</text>
+  <text x="127.5" y="364.9" text-anchor="start" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">401 Unauthorized</text>
+</g>
+<g class="note" data-position="over" data-actors="U,DB">
+  <polygon points="62,410.9 396.61,410.9 403.61,417.9 403.61,439.2 62,439.2" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="1.1" stroke-linejoin="round" />
+  <polygon points="396.61,410.9 403.61,417.9 396.61,417.9" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1.1" stroke-linejoin="round" />
+  <text x="232.81" y="425.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">Trace ID propagated across hops</text>
+</g>
+<g class="actor" data-id="U" data-label="Client" data-type="actor">
+  <circle cx="84" cy="43.7" r="6.2" fill="var(--_node-fill)" stroke="var(--_line)" stroke-width="1.5" />
+  <path d="M84,49.9 L84,63.99 M73.77,55.64 L94.23,55.64 M84,63.99 L75.63,76 M84,63.99 L92.37,76" fill="none" stroke="var(--_line)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="84" y="88.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">Client</text>
+</g>
+<g class="actor" data-id="GW" data-label="Gateway" data-type="participant">
+  <rect x="194.67" y="58.9" width="84.34" height="40" rx="6" ry="6" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <text x="236.84" y="78.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">Gateway</text>
+</g>
+<g class="actor" data-id="DB" data-label="Database" data-type="participant">
+  <rect x="336.48" y="58.9" width="90.27" height="40" rx="6" ry="6" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <text x="381.61" y="78.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">Database</text>
+</g>
+</svg>

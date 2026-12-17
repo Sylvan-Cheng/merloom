@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="mmd-svg mmd-67d605a2" viewBox="0 0 1318.66 338.09" width="1318.66" height="338.09" style="--bg:#0d1117;--fg:#e6edf3;--line:#3d444d;--accent:#4493f8;--muted:#9198a1;background:var(--bg)">
+<style>
+  .mmd-67d605a2 {
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--group-fill, var(--bg));
+    --_group-hdr:     var(--group-hdr, color-mix(in srgb, var(--fg) 5%, var(--bg)));
+    --_inner-stroke:  var(--inner-stroke, color-mix(in srgb, var(--fg) 12%, var(--bg)));
+    --_key-badge:     var(--key-badge, color-mix(in srgb, var(--fg) 10%, var(--_node-fill)));
+  }
+  .mmd-67d605a2 text { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+</style>
+<defs>
+  <marker id="mmd-67d605a2-arrow" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+    <polygon points="0 0.5, 8.5 3.5, 0 6.5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.6" stroke-linejoin="round" />
+  </marker>
+  <marker id="mmd-67d605a2-arrow-start" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <polygon points="0 0.5, 8.5 3.5, 0 6.5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.6" stroke-linejoin="round" />
+  </marker>
+  <marker id="mmd-67d605a2-arrow-thick" markerWidth="10.5" markerHeight="8" refX="9.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+    <polygon points="0.5 0.8, 9.8 4, 0.5 7.2" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.6" stroke-linejoin="round" />
+  </marker>
+  <marker id="mmd-67d605a2-arrow-thick-start" markerWidth="10.5" markerHeight="8" refX="9.5" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+    <polygon points="0.5 0.8, 9.8 4, 0.5 7.2" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.6" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="Edge" data-label="Edge Layer">
+  <rect x="378.19" y="48.15" width="364.48" height="249.94" rx="6" ry="6" fill="var(--_group-fill)" stroke="none" />
+  <path d="M378.19,76.15 L378.19,54.15 Q378.19,48.15 384.19,48.15 L736.67,48.15 Q742.67,48.15 742.67,54.15 L742.67,76.15 Z" fill="var(--_group-hdr)" stroke="none" />
+  <line x1="378.19" y1="76.15" x2="742.67" y2="76.15" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="390.19" y="62.15" text-anchor="start" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="0.35em">Edge Layer</text>
+  <rect x="378.19" y="48.15" width="364.48" height="249.94" rx="6" ry="6" fill="none" stroke="var(--_node-stroke)" stroke-width="1.25" />
+</g>
+<g class="subgraph" data-id="Data" data-label="Data Plane">
+  <rect x="782.67" y="66.55" width="340.37" height="110.9" rx="6" ry="6" fill="var(--_group-fill)" stroke="none" />
+  <path d="M782.67,94.55 L782.67,72.55 Q782.67,66.55 788.67,66.55 L1117.04,66.55 Q1123.04,66.55 1123.04,72.55 L1123.04,94.55 Z" fill="var(--_group-hdr)" stroke="none" />
+  <line x1="782.67" y1="94.55" x2="1123.04" y2="94.55" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="794.67" y="80.55" text-anchor="start" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="0.35em">Data Plane</text>
+  <rect x="782.67" y="66.55" width="340.37" height="110.9" rx="6" ry="6" fill="none" stroke="var(--_node-stroke)" stroke-width="1.25" />
+</g>
+<path class="edge" data-from="Client" data-to="GW" data-style="solid" data-arrow-start="false" data-arrow-end="true" d="M127.47,175.83 L167.47,175.83" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mmd-67d605a2-arrow)" />
+<path class="edge" data-from="GW" data-to="Auth" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="auth" d="M282.78,180.62 L394.19,180.62" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mmd-67d605a2-arrow)" />
+<path class="edge" data-from="Auth" data-to="Worker" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="miss" d="M472.52,126.6 L472.52,112.6 Q472.52,106.6 478.52,106.6 L611.73,106.6" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mmd-67d605a2-arrow)" />
+<path class="edge" data-from="Auth" data-to="Cache" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="hit" d="M472.52,234.64 L472.52,248.64 Q472.52,254.64 478.52,254.64 L609.88,254.64" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mmd-67d605a2-arrow)" />
+<path class="edge" data-from="Primary" data-to="Replica" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="replicate" d="M908.05,134 L987.28,134" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mmd-67d605a2-arrow)" />
+<path class="edge" data-from="Worker" data-to="Primary" data-style="thick" data-arrow-start="false" data-arrow-end="true" d="M724.82,106.6 L756.67,106.6 Q762.67,106.6 762.67,112.6 L762.67,128 Q762.67,134 768.67,134 L798.67,134" fill="none" stroke="var(--_line)" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#mmd-67d605a2-arrow-thick)" />
+<path class="edge" data-from="Replica" data-to="Resp" data-style="solid" data-arrow-start="false" data-arrow-end="true" d="M1107.04,134 L1137.04,134 Q1143.04,134 1143.04,140 L1143.04,156.86 Q1143.04,162.86 1149.04,162.86 L1165.1,162.86" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mmd-67d605a2-arrow)" />
+<path class="edge" data-from="Cache" data-to="Resp" data-style="solid" data-arrow-start="false" data-arrow-end="true" d="M726.67,254.64 L938.85,254.64 Q944.85,254.64 944.85,248.64 L944.85,185.83 Q944.85,179.83 950.85,179.83 L1165.1,179.83" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mmd-67d605a2-arrow)" />
+<path class="edge" data-from="Worker" data-to="GW" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="retry" d="M668.27,88.15 L668.27,50 Q668.27,44 662.27,44 L231.12,44 Q225.12,44 225.12,50 L225.12,157.38" fill="none" stroke="var(--_line)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#mmd-67d605a2-arrow)" />
+<g class="edge-label" data-from="GW" data-to="Auth" data-label="auth">
+  <rect x="316.1" y="169.97" width="35.85" height="21.3" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="334.03" y="180.62" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">auth</text>
+</g>
+<g class="edge-label" data-from="Auth" data-to="Worker" data-label="miss">
+  <rect x="516.65" y="95.95" width="37.03" height="21.3" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="535.16" y="106.6" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">miss</text>
+</g>
+<g class="edge-label" data-from="Auth" data-to="Cache" data-label="hit">
+  <rect x="521.16" y="243.99" width="26.34" height="21.3" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="534.33" y="254.64" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">hit</text>
+</g>
+<g class="edge-label" data-from="Primary" data-to="Replica" data-label="replicate">
+  <rect x="915.88" y="123.35" width="57.23" height="21.3" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="944.5" y="134" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">replicate</text>
+</g>
+<g class="edge-label" data-from="Worker" data-to="GW" data-label="retry">
+  <rect x="205.42" y="84.37" width="39.41" height="21.3" rx="4" ry="4" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="225.12" y="95.02" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="0.35em">retry</text>
+</g>
+<g class="node" data-id="Client" data-label="Client" data-shape="stadium">
+  <rect x="40" y="157.38" width="87.47" height="36.9" rx="18.45" ry="18.45" fill="color-mix(in srgb, #2f81f7 14%, var(--bg))" stroke="#2f81f7" stroke-width="1.25" />
+  <text x="83.73" y="175.83" text-anchor="middle" font-size="13" font-weight="500" fill="var(--fg)" dy="0.35em">Client</text>
+</g>
+<g class="node" data-id="GW" data-label="API Gateway" data-shape="rectangle">
+  <rect x="167.47" y="157.38" width="115.31" height="36.9" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <text x="225.12" y="175.83" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">API Gateway</text>
+</g>
+<g class="node" data-id="Resp" data-label="Response" data-shape="stadium">
+  <rect x="1163.04" y="152.89" width="115.63" height="36.9" rx="18.45" ry="18.45" fill="color-mix(in srgb, #2f81f7 14%, var(--bg))" stroke="#2f81f7" stroke-width="1.25" />
+  <text x="1220.85" y="171.34" text-anchor="middle" font-size="13" font-weight="500" fill="var(--fg)" dy="0.35em">Response</text>
+</g>
+<g class="node" data-id="Auth" data-label="Token Valid?" data-shape="diamond">
+  <polygon points="472.52,126.6 550.84,180.62 472.52,234.64 394.19,180.62" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.25" stroke-linejoin="round" />
+  <text x="472.52" y="180.62" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">Token Valid?</text>
+</g>
+<g class="node" data-id="Worker" data-label="App Worker" data-shape="rectangle">
+  <rect x="611.73" y="88.15" width="113.09" height="36.9" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <text x="668.27" y="106.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">App Worker</text>
+</g>
+<g class="node" data-id="Cache" data-label="Redis Cache" data-shape="cylinder">
+  <path d="M609.88,235.42 A58.4,8.24 0 0 1 726.67,235.42 L726.67,273.85 A58.4,8.24 0 0 1 609.88,273.85 Z" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <path d="M609.88,235.42 A58.4,8.24 0 0 0 726.67,235.42" fill="none" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <text x="668.27" y="258.76" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">Redis Cache</text>
+</g>
+<g class="node" data-id="Primary" data-label="Primary DB" data-shape="cylinder">
+  <path d="M798.67,114.79 A54.69,8.24 0 0 1 908.05,114.79 L908.05,153.22 A54.69,8.24 0 0 1 798.67,153.22 Z" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <path d="M798.67,114.79 A54.69,8.24 0 0 0 908.05,114.79" fill="none" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <text x="853.36" y="138.12" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">Primary DB</text>
+</g>
+<g class="node" data-id="Replica" data-label="Read Replica" data-shape="cylinder">
+  <path d="M987.28,114.79 A59.88,8.24 0 0 1 1107.04,114.79 L1107.04,153.22 A59.88,8.24 0 0 1 987.28,153.22 Z" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <path d="M987.28,114.79 A59.88,8.24 0 0 0 1107.04,114.79" fill="none" stroke="var(--_node-stroke)" stroke-width="1.25" />
+  <text x="1047.16" y="138.12" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="0.35em">Read Replica</text>
+</g>
+</svg>
